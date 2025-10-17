@@ -20,4 +20,4 @@ B1: Tải file dự án về
 B2: Tạo một dự án mới và sử dụng mã nguồn
 
 ## Kết quả đo
-![Biểu đồ kết quả đo][plot.png]
+![Biểu đồ kết quả đo](plot.png)
